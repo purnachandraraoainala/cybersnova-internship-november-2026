@@ -1,0 +1,48 @@
+PROJECT 6: WINDOWS EVENT LOG ANALYSIS
+=====================================
+
+Dataset:
+CA_4624_4625_LogonType2_LogonProc_chrome.evtx
+
+Total Events Examined: 4
+
+EVENT SUMMARY
+-------------
+
+1. Event ID: 4625
+   Account: IEUser
+   Result: Failed Logon
+   Logon Type: 2
+   Failure: Incorrect Password
+
+2. Event ID: 4624
+   Account: SYSTEM
+   Result: Successful Logon
+   Logon Type: 5
+   Process: services.exe
+
+3. Event ID: 4624
+   Account: IEUser
+   Result: Successful Logon
+   Logon Type: 2
+   Process: Chrome
+
+4. Event ID: 4624
+   Account: IEUser
+   Result: Successful Logon
+   Logon Type: 2
+   Process: Chrome
+
+INVESTIGATION OBSERVATIONS
+--------------------------
+- One failed logon was recorded.
+- Three successful logons were recorded.
+- Incorrect password was identified in Event 4625.
+- No source IP address was available.
+- No sufficient evidence to conclude malicious activity.
+
+Analysis Tool:
+Windows Event Viewer
+
+Optional Tool:
+Chainsaw (Skipped)

@@ -1,0 +1,186 @@
+Jun  9 06:06:20 combo kernel: klogd 1.4.1, log source = /proc/kmsg started.
+Jun  9 06:06:20 combo kernel: There is already a security framework initialized, register_security failed.
+Jun  9 06:06:22 combo hcid[1677]: HCI daemon ver 2.4 started
+Jun  9 06:06:22 combo sdpd[1681]: sdpd v1.5 started 
+Jun  9 06:06:30 combo kernel: cdrom: open failed.
+Jun  9 06:06:41 combo xinetd[2003]: bind failed (Address already in use (errno = 98)). service = telnet
+Jun  9 06:06:41 combo xinetd[2003]: Service telnet failed to start and is deactivated.
+Jun  9 06:06:41 combo xinetd[2003]: xinetd Version 2.3.13 started with libwrap loadavg options compiled in.
+Jun  9 06:06:41 combo xinetd[2003]: Started working: 30 available services
+Jun  9 06:06:45 combo gpm[2068]: Started gpm successfully. Entered daemon mode.
+Jun  9 06:06:48 combo htt_server[2080]: started.
+Jun  9 06:07:07 combo squid[2261]: Squid Parent: child process 2264 started
+Jun  9 06:07:24 combo mdmpd: mdmpd failed
+Jun 10 11:31:44 combo kernel: klogd 1.4.1, log source = /proc/kmsg started.
+Jun 10 11:31:44 combo kernel: There is already a security framework initialized, register_security failed.
+Jun 10 11:31:46 combo hcid[1708]: HCI daemon ver 2.4 started
+Jun 10 11:31:46 combo sdpd[1714]: sdpd v1.5 started 
+Jun 10 11:31:49 combo kernel: cdrom: open failed.
+Jun 10 11:32:03 combo xinetd[2034]: bind failed (Address already in use (errno = 98)). service = telnet
+Jun 10 11:32:03 combo xinetd[2034]: Service telnet failed to start and is deactivated.
+Jun 10 11:32:03 combo xinetd[2034]: xinetd Version 2.3.13 started with libwrap loadavg options compiled in.
+Jun 10 11:32:03 combo xinetd[2034]: Started working: 30 available services
+Jun 10 11:32:06 combo gpm[2094]: Started gpm successfully. Entered daemon mode.
+Jun 10 11:32:09 combo htt_server[2106]: started.
+Jun 10 11:32:28 combo squid[2292]: Squid Parent: child process 2295 started
+Jun 10 11:32:47 combo mdmpd: mdmpd failed
+Jun 30 20:53:04 combo klogind[19272]: Authentication failed from 163.27.187.39 (163.27.187.39): Permission denied in replay cache code 
+Jun 30 20:53:04 combo klogind[19272]: Kerberos authentication failed 
+Jun 30 20:53:04 combo klogind[19287]: Authentication failed from 163.27.187.39 (163.27.187.39): Permission denied in replay cache code 
+Jun 30 20:53:04 combo klogind[19287]: Kerberos authentication failed 
+Jun 30 20:53:04 combo klogind[19286]: Authentication failed from 163.27.187.39 (163.27.187.39): Permission denied in replay cache code 
+Jun 30 20:53:04 combo klogind[19286]: Kerberos authentication failed 
+Jun 30 20:53:04 combo klogind[19271]: Authentication failed from 163.27.187.39 (163.27.187.39): Permission denied in replay cache code 
+Jun 30 20:53:04 combo klogind[19271]: Kerberos authentication failed 
+Jun 30 20:53:04 combo klogind[19270]: Authentication failed from 163.27.187.39 (163.27.187.39): Permission denied in replay cache code 
+Jun 30 20:53:04 combo klogind[19270]: Kerberos authentication failed 
+Jun 30 20:53:04 combo klogind[19269]: Authentication failed from 163.27.187.39 (163.27.187.39): Permission denied in replay cache code 
+Jun 30 20:53:04 combo klogind[19269]: Kerberos authentication failed 
+Jun 30 20:53:04 combo klogind[19268]: Authentication failed from 163.27.187.39 (163.27.187.39): Permission denied in replay cache code 
+Jun 30 20:53:04 combo klogind[19288]: Authentication failed from 163.27.187.39 (163.27.187.39): Permission denied in replay cache code 
+Jun 30 20:53:04 combo klogind[19274]: Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort 
+Jun 30 20:53:04 combo klogind[19268]: Kerberos authentication failed 
+Jun 30 20:53:04 combo klogind[19288]: Kerberos authentication failed 
+Jun 30 20:53:04 combo klogind[19274]: Kerberos authentication failed 
+Jun 30 20:53:06 combo klogind[19266]: Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort 
+Jun 30 20:53:06 combo klogind[19266]: Kerberos authentication failed 
+Jun 30 20:53:06 combo klogind[19267]: Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort 
+Jun 30 20:53:06 combo klogind[19267]: Kerberos authentication failed 
+Jun 30 20:53:06 combo klogind[19278]: Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort 
+Jun 30 20:53:06 combo klogind[19278]: Kerberos authentication failed 
+Jun 30 20:53:06 combo klogind[19273]: Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort 
+Jun 30 20:53:06 combo klogind[19273]: Kerberos authentication failed 
+Jun 30 20:53:06 combo klogind[19276]: Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort 
+Jun 30 20:53:06 combo klogind[19276]: Kerberos authentication failed 
+Jun 30 20:53:06 combo klogind[19275]: Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort 
+Jun 30 20:53:06 combo klogind[19275]: Kerberos authentication failed 
+Jun 30 20:53:06 combo klogind[19277]: Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort 
+Jun 30 20:53:06 combo klogind[19277]: Kerberos authentication failed 
+Jun 30 20:53:06 combo klogind[19279]: Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort 
+Jun 30 20:53:06 combo klogind[19279]: Kerberos authentication failed 
+Jun 30 20:53:06 combo klogind[19280]: Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort 
+Jun 30 20:53:06 combo klogind[19281]: Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort 
+Jun 30 20:53:06 combo klogind[19282]: Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort 
+Jun 30 20:53:06 combo klogind[19280]: Kerberos authentication failed 
+Jun 30 20:53:06 combo klogind[19283]: Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort 
+Jun 30 20:53:06 combo klogind[19281]: Kerberos authentication failed 
+Jun 30 20:53:06 combo klogind[19285]: Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort 
+Jun 30 20:53:06 combo klogind[19284]: Authentication failed from 163.27.187.39 (163.27.187.39): Software caused connection abort 
+Jun 30 20:53:06 combo klogind[19282]: Kerberos authentication failed 
+Jun 30 20:53:06 combo klogind[19283]: Kerberos authentication failed 
+Jun 30 20:53:06 combo klogind[19285]: Kerberos authentication failed 
+Jun 30 20:53:06 combo klogind[19284]: Kerberos authentication failed 
+Jul 27 14:41:57 combo kernel: klogd 1.4.1, log source = /proc/kmsg started.
+Jul 27 14:41:58 combo kernel: There is already a security framework initialized, register_security failed.
+Jul 27 14:41:59 combo hcid[1690]: HCI daemon ver 2.4 started
+Jul 27 14:41:59 combo sdpd[1696]: sdpd v1.5 started 
+Jul 27 14:42:04 combo kernel: cdrom: open failed.
+Jul 27 14:42:17 combo xinetd[2016]: bind failed (Address already in use (errno = 98)). service = telnet
+Jul 27 14:42:17 combo xinetd[2016]: Service telnet failed to start and is deactivated.
+Jul 27 14:42:17 combo xinetd[2016]: xinetd Version 2.3.13 started with libwrap loadavg options compiled in.
+Jul 27 14:42:17 combo xinetd[2016]: Started working: 30 available services
+Jul 27 14:42:20 combo gpm[2076]: Started gpm successfully. Entered daemon mode.
+Jul 27 14:42:23 combo htt_server[2088]: started.
+Jul 27 14:42:43 combo squid[2274]: Squid Parent: child process 2276 started
+Jul 27 14:43:00 combo mdmpd: mdmpd failed
+Aug  5 05:01:30 combo login[25160]: FAILED LOGIN 1 FROM (null) FOR    , Authentication failure
+Aug  5 05:01:30 combo login[25160]: FAILED LOGIN 2 FROM (null) FOR , Authentication failure
+Aug  8 06:26:26 combo login[2831]: FAILED LOGIN 1 FROM (null) FOR root, Authentication failure
+Aug  8 06:26:32 combo login[2831]: FAILED LOGIN 2 FROM (null) FOR nf, Authentication failure
+Aug  8 06:26:44 combo login[2831]: FAILED LOGIN 3 FROM (null) FOR root, Authentication failure
+Aug  8 06:26:50 combo login[2831]: FAILED LOGIN SESSION FROM (null) FOR root, Authentication failure
+Aug  8 09:57:43 combo login[19993]: FAILED LOGIN 1 FROM (null) FOR   , Authentication failure
+Aug  8 09:57:43 combo login[19993]: FAILED LOGIN 2 FROM (null) FOR , Authentication failure
+Sep 19 05:57:37 combo kernel: klogd 1.4.1, log source = /proc/kmsg started.
+Sep 19 05:57:37 combo kernel: There is already a security framework initialized, register_security failed.
+Sep 19 05:57:39 combo hcid[1708]: HCI daemon ver 2.4 started
+Sep 19 05:57:39 combo sdpd[1714]: sdpd v1.5 started 
+Sep 19 05:57:42 combo kernel: cdrom: open failed.
+Sep 19 05:57:56 combo xinetd[2034]: bind failed (Address already in use (errno = 98)). service = telnet
+Sep 19 05:57:56 combo xinetd[2034]: Service telnet failed to start and is deactivated.
+Sep 19 05:57:56 combo xinetd[2034]: xinetd Version 2.3.13 started with libwrap loadavg options compiled in.
+Sep 19 05:57:56 combo xinetd[2034]: Started working: 30 available services
+Sep 19 05:57:59 combo gpm[2094]: Started gpm successfully. Entered daemon mode.
+Sep 19 05:58:02 combo htt_server[2106]: started.
+Sep 19 05:58:21 combo squid[2292]: Squid Parent: child process 2294 started
+Sep 19 05:58:38 combo mdmpd: mdmpd failed
+Sep 28 09:03:45 combo sendmail: sendmail shutdown failed
+Sep 28 09:08:58 combo sendmail: sendmail shutdown failed
+Sep 28 09:09:17 combo kernel: Kernel logging (proc) stopped.
+Sep 28 09:10:49 combo kernel: klogd 1.4.1, log source = /proc/kmsg started.
+Sep 28 09:10:49 combo kernel: There is already a security framework initialized, register_security failed.
+Sep 28 09:10:50 combo hcid[1680]: HCI daemon ver 2.4 started
+Sep 28 09:10:51 combo sdpd[1686]: sdpd v1.5 started 
+Sep 28 09:10:55 combo kernel: cdrom: open failed.
+Sep 28 09:11:10 combo xinetd[2006]: bind failed (Address already in use (errno = 98)). service = telnet
+Sep 28 09:11:10 combo xinetd[2006]: Service telnet failed to start and is deactivated.
+Sep 28 09:11:10 combo xinetd[2006]: xinetd Version 2.3.13 started with libwrap loadavg options compiled in.
+Sep 28 09:11:10 combo xinetd[2006]: Started working: 30 available services
+Sep 28 09:11:20 combo gpm[2071]: Started gpm successfully. Entered daemon mode.
+Sep 28 09:11:24 combo htt_server[2083]: started.
+Sep 28 09:11:55 combo squid[2265]: Squid Parent: child process 2267 started
+Sep 28 09:12:22 combo mdmpd: mdmpd failed
+Sep 29 12:28:40 combo sendmail: sendmail shutdown failed
+Sep 29 12:28:40 combo sendmail: sm-client shutdown failed
+Oct 23 12:40:02 combo klogind[22519]: Authentication failed from 81.181.213.88 (88-213-181-81-cable.canals.ro): Software caused connection abort 
+Oct 23 12:40:02 combo klogind[22519]: Kerberos authentication failed 
+Oct 23 12:40:10 combo klogind[22527]: Authentication failed from 81.181.213.88 (88-213-181-81-cable.canals.ro): Software caused connection abort 
+Oct 23 12:40:10 combo klogind[22527]: Kerberos authentication failed 
+Oct 25 10:07:11 combo kernel: Kernel logging (proc) stopped.
+Oct 25 10:08:46 combo kernel: klogd 1.4.1, log source = /proc/kmsg started.
+Oct 25 10:08:47 combo kernel: There is already a security framework initialized, register_security failed.
+Oct 25 10:08:48 combo hcid[1677]: HCI daemon ver 2.4 started
+Oct 25 10:08:49 combo sdpd[1683]: sdpd v1.5 started 
+Oct 25 10:08:58 combo kernel: cdrom: open failed.
+Oct 25 10:09:10 combo xinetd[2003]: bind failed (Address already in use (errno = 98)). service = telnet
+Oct 25 10:09:10 combo xinetd[2003]: Service telnet failed to start and is deactivated.
+Oct 25 10:09:10 combo xinetd[2003]: xinetd Version 2.3.13 started with libwrap loadavg options compiled in.
+Oct 25 10:09:10 combo xinetd[2003]: Started working: 30 available services
+Oct 25 10:09:17 combo gpm[2068]: Started gpm successfully. Entered daemon mode.
+Oct 25 10:09:20 combo htt_server[2080]: started.
+Oct 25 10:09:39 combo squid[2261]: Squid Parent: child process 2263 started
+Oct 25 10:09:58 combo mdmpd: mdmpd failed
+Dec  6 12:20:20 combo messagebus: messagebus shutdown failed
+Dec  6 12:20:29 combo xfs: xfs shutdown failed
+Dec  6 12:20:29 combo FreeWnn: jserver shutdown failed
+Dec  6 12:20:31 combo mysqld: Stopping MySQL:  failed
+Dec  6 12:20:50 combo sendmail: sm-client shutdown failed
+Dec  6 12:21:10 combo named: named shutdown failed
+Dec  6 12:21:21 combo nfslock: rpc.statd shutdown failed
+Dec  6 12:21:21 combo portmap: portmap shutdown failed
+Dec  6 12:21:22 combo kernel: Kernel logging (proc) stopped.
+Dec  6 12:22:57 combo kernel: klogd 1.4.1, log source = /proc/kmsg started.
+Dec  6 12:22:58 combo kernel: There is already a security framework initialized, register_security failed.
+Dec  6 12:22:59 combo hcid[1680]: HCI daemon ver 2.4 started
+Dec  6 12:23:00 combo sdpd[1686]: sdpd v1.5 started 
+Dec  6 12:23:07 combo kernel: cdrom: open failed.
+Dec  6 12:23:19 combo xinetd[2006]: bind failed (Address already in use (errno = 98)). service = telnet
+Dec  6 12:23:19 combo xinetd[2006]: Service telnet failed to start and is deactivated.
+Dec  6 12:23:19 combo xinetd[2006]: xinetd Version 2.3.13 started with libwrap loadavg options compiled in.
+Dec  6 12:23:20 combo xinetd[2006]: Started working: 30 available services
+Dec  6 12:23:29 combo gpm[2072]: Started gpm successfully. Entered daemon mode.
+Dec  6 12:23:34 combo htt_server[2084]: started.
+Dec  6 12:24:11 combo squid[2282]: Squid Parent: child process 2284 started
+Dec  6 12:24:35 combo mdmpd: mdmpd failed
+Dec  9 09:43:06 combo kernel: Kernel logging (proc) stopped.
+Dec  9 09:43:25 combo kernel: klogd 1.4.1, log source = /proc/kmsg started.
+Jan 26 11:53:05 combo sendmail: sendmail shutdown failed
+Jan 26 11:53:06 combo sendmail: sm-client shutdown failed
+Jan 26 12:20:09 combo mysqld: Stopping MySQL:  failed
+Jan 26 12:20:17 combo sendmail: sendmail shutdown failed
+Jan 26 12:20:22 combo named: named shutdown failed
+Jan 26 12:20:31 combo kernel: Kernel logging (proc) stopped.
+Jan 26 12:22:06 combo kernel: klogd 1.4.1, log source = /proc/kmsg started.
+Jan 26 12:22:07 combo kernel: There is already a security framework initialized, register_security failed.
+Jan 26 12:22:08 combo hcid[1687]: HCI daemon ver 2.4 started
+Jan 26 12:22:09 combo sdpd[1693]: sdpd v1.5 started 
+Jan 26 12:22:25 combo kernel: cdrom: open failed.
+Jan 26 12:22:41 combo xinetd[2013]: bind failed (Address already in use (errno = 98)). service = telnet
+Jan 26 12:22:41 combo xinetd[2013]: Service telnet failed to start and is deactivated.
+Jan 26 12:22:41 combo xinetd[2013]: xinetd Version 2.3.13 started with libwrap loadavg options compiled in.
+Jan 26 12:22:42 combo xinetd[2013]: Started working: 30 available services
+Jan 26 12:22:44 combo gpm[2080]: Started gpm successfully. Entered daemon mode.
+Jan 26 12:22:44 combo PAM-rootok[2089]: pam_check_access failed, user does not have proper access: system_u:system_r:kernel_t
+Jan 26 12:22:47 combo htt_server[2092]: started.
+Jan 26 12:23:10 combo squid[2273]: Squid Parent: child process 2275 started
+Jan 26 12:23:31 combo mdmpd: mdmpd failed

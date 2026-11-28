@@ -1,0 +1,33 @@
+DIGITAL FORENSICS - EVIDENCE LIST
+
+E01 - Original disk image
+Filename: ntfs1-gen0.E01
+Location: Evidence/
+Format: Expert Witness Format (EWF)
+SHA-256: 96e525f53d50f986461151f8e9c07588633215477a6b8a3f744b2eeebe512460
+
+E02 - Extracted NTFS transaction log
+Filename: NTFS_LogFile.bin
+Location: Working_Copy/
+Size: 4.5 MB
+
+E03 - NTFS filesystem bodyfile
+Filename: bodyfile.txt
+Location: Timeline/
+
+E04 - Filesystem timeline
+Filename: timeline.csv
+Location: Timeline/
+
+E05 - Timeline findings
+Filename: Timeline_Findings.txt
+Location: Reports/
+
+E06 - Deleted directory metadata
+MFT Entry: 31
+Name: Compressed and Encrypted
+Status: Not allocated
+Creation: 2008-12-31 17:45:24.903 EST
+
+RECOVERY RESULT:
+Files recovered using tsk_recover: 0

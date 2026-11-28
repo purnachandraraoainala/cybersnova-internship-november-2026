@@ -1,0 +1,23 @@
+DIGITAL FORENSICS - TIMELINE FINDINGS
+
+Date: 31 December 2008
+Timezone: EST
+
+17:44:17 - RAW directory created (MFT 27).
+17:44:33 - Compressed directory created (MFT 28).
+17:44:43 - Encrypted directory created (MFT 29).
+17:45:15 - System Volume Information created (MFT 30).
+17:45:24 - Compressed and Encrypted directory created (MFT 31).
+17:45:28 - MFT record 31 last modified.
+
+KEY OBSERVATIONS:
+- Four directory records are allocated.
+- MFT entry 31 is marked not allocated.
+- MFT metadata preserves the name Compressed and Encrypted.
+- MFT entry 29 contains an EFS metadata stream.
+- No files were recovered using tsk_recover.
+
+LIMITATIONS:
+- The contents of the deleted directory have not been established.
+- No attribution of deletion to a particular user is possible.
+- Timeline timestamps are filesystem metadata, not proof of user actions.

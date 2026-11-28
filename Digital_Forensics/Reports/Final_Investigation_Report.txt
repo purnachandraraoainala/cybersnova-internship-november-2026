@@ -1,0 +1,84 @@
+DIGITAL FORENSICS INVESTIGATION REPORT
+
+1. INVESTIGATION OVERVIEW
+Case: NTFS Disk Image Investigation
+Evidence Image: ntfs1-gen0.E01
+Filesystem: NTFS
+Tool: Sleuth Kit 4.12.1
+Platform: Kali Linux
+
+2. EVIDENCE INTEGRITY
+Original Image: ntfs1-gen0.E01
+Format: Expert Witness Format (EWF)
+SHA-256:
+96e525f53d50f986461151f8e9c07588633215477a6b8a3f744b2eeebe512460
+
+The SHA-256 hash matched during the recorded integrity checks.
+
+3. FILESYSTEM ANALYSIS
+The NTFS filesystem was examined using Sleuth Kit.
+The following directories were identified:
+- RAW
+- Compressed
+- Encrypted
+- System Volume Information
+- Compressed and Encrypted (deleted)
+
+4. DELETED DIRECTORY FINDING
+MFT Entry: 31
+Name: Compressed and Encrypted
+Status: Not allocated
+Creation: 31 December 2008, 17:45:24 EST
+Last MFT modification: 17:45:28 EST
+
+The directory metadata remains identifiable.
+Its contents have not been established.
+
+5. RECOVERY RESULTS
+Tool: tsk_recover
+Result: 0 files recovered.
+
+This result applies to the recovery attempt performed on this image.
+
+6. TIMELINE FINDINGS
+31 December 2008:
+17:44:17 - RAW directory created.
+17:44:33 - Compressed directory created.
+17:44:43 - Encrypted directory created.
+17:45:15 - System Volume Information created.
+17:45:24 - Compressed and Encrypted directory created.
+17:45:28 - MFT Entry 31 modified.
+
+These timestamps represent filesystem metadata and do not independently prove user actions.
+
+7. ADDITIONAL ANALYSIS
+The NTFS $LogFile was extracted as NTFS_LogFile.bin.
+Its binary structure signatures were identified.
+A complete transaction-log interpretation was not performed.
+
+8. CONCLUSION
+The investigation identified several NTFS directories and one deallocated directory record named Compressed and Encrypted.
+The SHA-256 hash remained consistent during the recorded checks.
+The recovery attempt returned zero files.
+
+The available evidence does not establish the deleted directory's contents or identify who deleted it.
+
+9. TOOLS USED
+- Sleuth Kit
+- fls
+- istat
+- icat
+- tsk_recover
+- mactime
+- sha256sum
+- file
+
+10. EVIDENCE AND SCREENSHOTS
+Evidence_List.txt
+Timeline_Findings.txt
+Screenshots folder
+Timeline/bodyfile.txt
+Timeline/timeline.csv
+Working_Copy/NTFS_LogFile.bin
+
+END OF REPORT
